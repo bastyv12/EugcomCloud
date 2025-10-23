@@ -1,0 +1,33 @@
+/* print.css */
+
+/* Establece el color del borde de la tabla y las celdas a negro */
+table.table-bordered,
+table.table-bordered th,
+table.table-bordered td {
+    border-color: black !important;
+}
+
+/* Otros estilos para impresión */
+body {
+    font-family: Arial, sans-serif;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+
+thead {
+    background-color: #f2f2f2;
+}
+
+tfoot {
+    font-weight: bold;
+}
+
